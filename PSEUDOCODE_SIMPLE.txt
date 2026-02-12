@@ -1,0 +1,18 @@
+open = {start}
+closed = {}
+g[start] = 0
+
+while open not empty:
+    current = node in open with lowest f  (f = g + h)
+    
+    if current == goal: trace back, done
+    
+    move current from open → closed
+    
+    for each neighbor of current:
+        skip if in closed or is wall
+        new_g = g[current] + 1
+        if new_g < g[neighbor]:
+            g[neighbor] = new_g
+            parent[neighbor] = current
+            add neighbor to open
