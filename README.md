@@ -12,4 +12,8 @@ Should be exciting.
 ## Write-along Notes
 > just some thoughts as I write the code.
 
+### 1. Getting the map and basic grid setup
+I just ran the macroquad setup example as is, and it works. I don't like that it describes the grid dimensions as a multiple of the node dimensions.
+I will change that to be a fixed size grid, with a variable controlling node dimensions (radius? or side length since it's a square?).
+Since I would like to be able to play around with how the node size affects the routing results.
 
